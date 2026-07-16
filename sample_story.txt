@@ -1,0 +1,81 @@
+EPISODE: ep01 | The Messenger
+
+SCENE: sc01
+LOCATION: Silver Pine Forest
+BACKGROUND: tall silver pines, dappled sunlight, needle-covered path
+WEATHER: light breeze
+TIME: day
+CAMERA: wide shot
+LIGHTING: natural
+ACTION: footsteps on fallen leaves, distant wind
+DURATION: auto
+MUSIC_MOOD: peaceful
+SFX: wind, footstep
+SUMMARY: Aiko walks alone through the forest, lost in thought.
+
+CHARACTER: Aiko
+APPEARANCE: long black hair tied back in a braid, amber eyes, pale skin
+CLOTHING: forest-green traveling cloak over dark leather armor
+EXPRESSION: distant, thoughtful
+EMOTION: calm
+LANGUAGE: en
+DIALOGUE: Three years since I've been home.
+
+CHARACTER: Aiko
+EMOTION: sad
+DIALOGUE: I wonder if the village even remembers me.
+
+SCENE: sc02
+LOCATION: Silver Pine Forest
+WEATHER: sudden gust
+TIME: day
+CAMERA: tracking shot
+LIGHTING: natural
+ACTION: running footsteps, a sudden gust of wind
+DURATION: auto
+MUSIC_MOOD: suspense
+SFX: wind, footstep
+SUMMARY: A masked messenger drops from the trees, forcing Aiko to a stop.
+
+CHARACTER: Messenger
+APPEARANCE: short silver hair, a plain cloth mask over the lower face
+CLOTHING: dark grey courier coat, leather satchel
+EXPRESSION: urgent
+EMOTION: excited
+LANGUAGE: en
+DIALOGUE: Aiko of the Silver Pine, I've been searching for you!
+
+CHARACTER: Aiko
+EXPRESSION: guarded
+EMOTION: determined
+DIALOGUE: Who sent you?
+
+CHARACTER: Messenger
+EMOTION: afraid
+DIALOGUE: There's no time. The village is under attack.
+
+SCENE: sc03
+LOCATION: Village Gate
+BACKGROUND: wooden gate engulfed in flames, smoke rising over rooftops
+TIME: night
+CAMERA: aerial
+LIGHTING: dramatic backlight
+ACTION: explosion, sword clash, crowd screaming
+DURATION: auto
+MUSIC_MOOD: action
+SFX: explosion, sword_clash, crowd
+SUMMARY: Aiko arrives to find the gate in flames and villagers fleeing.
+
+CHARACTER: Aiko
+EMOTION: shocked
+DIALOGUE: No... not again.
+
+CHARACTER: Ren
+APPEARANCE: short brown hair, a scar over one eyebrow
+CLOTHING: patched blue villager tunic
+EMOTION: determined
+DIALOGUE: Aiko! You made it back!
+
+CHARACTER: Aiko
+EMOTION: angry
+DIALOGUE: Ren, get everyone behind me, now!

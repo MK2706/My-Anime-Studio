@@ -1,0 +1,34 @@
+# Core
+torch>=2.1
+numpy
+Pillow
+
+# Image generation: animagine-xl-4.0, IP-Adapter, ControlNet openpose, x4 upscaler
+diffusers>=0.30.0
+transformers>=4.40.0
+accelerate
+safetensors
+controlnet_aux           # OpenposeDetector, used by generate_pose_conditioned_image
+
+# Voice: coqui/XTTS-v2
+# NOTE: the original PyPI package "TTS" (coqui-ai/TTS) is unmaintained and
+# hard-caps at Python <3.12, so it fails to install/import on 3.12+.
+# "coqui-tts" is the actively maintained idiap/coqui-ai-TTS fork -- it still
+# imports as `from TTS.api import TTS` (same API), with prebuilt wheels for
+# Linux/macOS/Windows, tested on Python 3.10-3.12+ and recent PyTorch. It is
+# a drop-in replacement; no code changes needed beyond this requirement.
+coqui-tts>=0.27.5
+
+# Music: facebook/musicgen-large (via transformers, already listed above)
+
+# SFX: facebook/audiogen-medium (no transformers pipeline for this checkpoint)
+audiocraft
+
+# Video assembly (ffmpeg binary must also be installed on the system / Kaggle image)
+moviepy
+
+# progress bars for batch generation
+tqdm
+
+# Lip sync: Wav2Lip is not pip-installable -- clone it separately, see
+# anime_studio/lipsync.py's module docstring for setup steps.
